@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SkillMatch Platform</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🚀 Skill-Based Internship Matcher</h1>
+    <p>Find your perfect opportunity with transparent scoring</p>
+
+    <form action="/match" method="POST">
+
+        <div class="form-group">
+            <label>Python Skill</label>
+            <select name="Python">
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>React Skill</label>
+            <select name="React">
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Communication Skill</label>
+            <select name="Communication">
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn">Check My Match</button>
+
+    </form>
+</div>
+
+</body>
+</html>
